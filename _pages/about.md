@@ -1,34 +1,51 @@
+
 ---
 layout: about
-title: about
+title: 关于我
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: 复旦大学 · 智能科学与技术
 
-profile:
-  align: right
-  image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
-
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+selected_papers: false
+social: false
 
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  enabled: false
 
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+# 关于我
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+目前就读于复旦大学，专业为智能科学与技术。
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+我的兴趣主要集中在具身智能与机器人学习领域。目前的研究方向是 **MoE for VLA**，即混合专家模型在视觉-语言-动作模型中的应用。
+
+我希望持续探索智能模型的架构设计、专家专业化机制以及不同模块之间的协同方式，并通过实际项目和实验逐步积累研究经验。
+
+# 研究兴趣
+
+- **Mixture of Experts (MoE)**：专家专业化、动态路由、专家结构演化与模型架构设计。
+- **Vision-Language-Action (VLA)**：视觉、语言与动作的统一建模，以及具身智能中的应用。
+- **Embodied AI**：机器人学习、空间智能与智能体和物理环境的交互。
+
+# 研究与项目
+
+目前主要围绕 MoE 与 VLA 开展文献调研、研究问题梳理与技术探索。
+
+后续将在这里记录具体研究项目、技术实现、实验过程与阶段性成果。
+
+# 学习记录
+
+这里将持续整理：
+
+- 学术论文阅读与研究笔记
+- 人工智能相关技术学习
+- 编程实践与开源项目
+- 研究过程中的思考与总结
+
+# 关于本站
+
+这是我的个人学术主页与学习档案。
+
+我希望通过这个网站记录自己的学习、研究与成长，将零散的知识、项目经验和思考逐渐沉淀下来。
